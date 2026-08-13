@@ -1015,7 +1015,7 @@ This project demonstrates practical experience with:
 
 # 👩‍💻 Author
 
-**Sia Gupta**
+**Vidisha Gupta**
 
 B.Tech Computer Science Engineering — Data Science
 
