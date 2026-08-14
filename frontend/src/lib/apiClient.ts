@@ -39,7 +39,8 @@ export class ApiError extends Error {
   }
 }
 
-let BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api/v1";
+// let BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api/v1";
+let BASE_URL = process.env.NEXT_PUBLIC_API_URL || "https://duolingo-backend-xtlu.onrender.com/api/v1";
 if (!BASE_URL.includes("/api/v1")) {
   if (BASE_URL.endsWith("/")) {
     BASE_URL = BASE_URL.slice(0, -1);
